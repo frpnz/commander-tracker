@@ -1,14 +1,14 @@
 {
   "by_player": [
     {
-      "games": 157,
+      "games": 159,
       "player": "Da",
-      "wins": 44
+      "wins": 45
     },
     {
-      "games": 138,
+      "games": 140,
       "player": "Fra",
-      "wins": 46
+      "wins": 47
     },
     {
       "games": 119,
@@ -16,12 +16,12 @@
       "wins": 22
     },
     {
-      "games": 102,
+      "games": 104,
       "player": "Matti",
       "wins": 30
     },
     {
-      "games": 87,
+      "games": 89,
       "player": "Giamma",
       "wins": 28
     },
@@ -57,7 +57,7 @@
     {
       "bracket": 4,
       "commander": "Halana",
-      "games": 39,
+      "games": 40,
       "player": "Giamma",
       "wins": 13
     },
@@ -120,7 +120,7 @@
     {
       "bracket": 4,
       "commander": "Kruphix",
-      "games": 21,
+      "games": 22,
       "player": "Giamma",
       "wins": 8
     },
@@ -272,6 +272,20 @@
       "wins": 1
     },
     {
+      "bracket": 4,
+      "commander": "Kenrith",
+      "games": 6,
+      "player": "Fra",
+      "wins": 4
+    },
+    {
+      "bracket": 4,
+      "commander": "Tam, the Possibility",
+      "games": 6,
+      "player": "Da",
+      "wins": 1
+    },
+    {
       "bracket": 3,
       "commander": "Volo",
       "games": 6,
@@ -321,13 +335,6 @@
       "wins": 3
     },
     {
-      "bracket": 4,
-      "commander": "Kenrith",
-      "games": 4,
-      "player": "Fra",
-      "wins": 3
-    },
-    {
       "bracket": 5,
       "commander": "Zaxara l'esemplare",
       "games": 4,
@@ -368,13 +375,6 @@
       "games": 4,
       "player": "Stanka",
       "wins": 1
-    },
-    {
-      "bracket": 4,
-      "commander": "Tam, the Possibility",
-      "games": 4,
-      "player": "Da",
-      "wins": 0
     },
     {
       "bracket": 3,
@@ -479,6 +479,13 @@
       "commander": "Phelddagrif",
       "games": 2,
       "player": "Fra",
+      "wins": 0
+    },
+    {
+      "bracket": 3,
+      "commander": "Uugguu, the Omniplasm",
+      "games": 2,
+      "player": "Matti",
       "wins": 0
     },
     {
@@ -1422,7 +1429,7 @@
           "winner_player": "Stanka"
         }
       ],
-      "generated_utc": "1970-01-01T00:00:00Z",
+      "generated_utc": "2026-12-03T00:01:00+01:00Z",
       "meta_profile": {
         "method": "delta_player_minus_avg_table_excl_player",
         "min_games_default": 3,
@@ -4935,7 +4942,7 @@
           "winner_player": "Da"
         }
       ],
-      "generated_utc": "1970-01-01T00:00:00Z",
+      "generated_utc": "2026-12-03T00:01:00+01:00Z",
       "meta_profile": {
         "method": "delta_player_minus_avg_table_excl_player",
         "min_games_default": 3,
@@ -5661,17 +5668,17 @@
     "4": {
       "by_player": [
         {
-          "games": 61,
+          "games": 63,
           "player": "Fra",
-          "wins": 15
+          "wins": 16
         },
         {
-          "games": 60,
+          "games": 62,
           "player": "Da",
-          "wins": 11
+          "wins": 12
         },
         {
-          "games": 47,
+          "games": 49,
           "player": "Matti",
           "wins": 13
         },
@@ -5681,7 +5688,7 @@
           "wins": 9
         },
         {
-          "games": 38,
+          "games": 40,
           "player": "Giamma",
           "wins": 12
         },
@@ -5707,7 +5714,7 @@
         {
           "bracket": 4,
           "commander": "Halana",
-          "games": 15,
+          "games": 16,
           "player": "Giamma",
           "wins": 6
         },
@@ -5724,6 +5731,13 @@
           "games": 13,
           "player": "Teo",
           "wins": 2
+        },
+        {
+          "bracket": 4,
+          "commander": "Kruphix",
+          "games": 12,
+          "player": "Giamma",
+          "wins": 4
         },
         {
           "bracket": 4,
@@ -5745,13 +5759,6 @@
           "games": 12,
           "player": "Fra",
           "wins": 2
-        },
-        {
-          "bracket": 4,
-          "commander": "Kruphix",
-          "games": 11,
-          "player": "Giamma",
-          "wins": 4
         },
         {
           "bracket": 4,
@@ -5866,6 +5873,20 @@
           "wins": 0
         },
         {
+          "bracket": 4,
+          "commander": "Kenrith",
+          "games": 4,
+          "player": "Fra",
+          "wins": 2
+        },
+        {
+          "bracket": 4,
+          "commander": "Tam, the Possibility",
+          "games": 4,
+          "player": "Da",
+          "wins": 1
+        },
+        {
           "bracket": 5,
           "commander": "Braids",
           "games": 4,
@@ -5923,13 +5944,6 @@
         },
         {
           "bracket": 4,
-          "commander": "Kenrith",
-          "games": 2,
-          "player": "Fra",
-          "wins": 1
-        },
-        {
-          "bracket": 4,
           "commander": "Piedemoccio e Squee",
           "games": 2,
           "player": "Fra",
@@ -5965,13 +5979,6 @@
         },
         {
           "bracket": 4,
-          "commander": "Tam, the Possibility",
-          "games": 2,
-          "player": "Da",
-          "wins": 0
-        },
-        {
-          "bracket": 4,
           "commander": "Raffine",
           "games": 2,
           "player": "Fra",
@@ -5980,6 +5987,13 @@
         {
           "bracket": 3,
           "commander": "Flubs",
+          "games": 2,
+          "player": "Matti",
+          "wins": 0
+        },
+        {
+          "bracket": 3,
+          "commander": "Uugguu, the Omniplasm",
           "games": 2,
           "player": "Matti",
           "wins": 0
@@ -6205,31 +6219,11 @@
           "wins": 1
         },
         {
-          "b_post": 4.3238904423145,
-          "b_post_map": 4.5,
-          "b_post_sd": 0.46691254594323,
-          "bracket_prior": 4,
-          "commander": "Halana",
-          "cpr_z": 1.068856200475,
-          "games": 15,
-          "wins": 6
-        },
-        {
           "b_post": 3.5580613758931,
           "b_post_map": 3.75,
           "b_post_sd": 0.75997244384579,
           "bracket_prior": 4,
           "commander": "Raffine",
-          "cpr_z": -1.0263408958907,
-          "games": 2,
-          "wins": 0
-        },
-        {
-          "b_post": 3.5580613758931,
-          "b_post_map": 3.75,
-          "b_post_sd": 0.75997244384579,
-          "bracket_prior": 4,
-          "commander": "Tam, the Possibility",
           "cpr_z": -1.0263408958907,
           "games": 2,
           "wins": 0
@@ -6295,6 +6289,16 @@
           "wins": 1
         },
         {
+          "b_post": 4.2661945792145,
+          "b_post_map": 4.25,
+          "b_post_sd": 0.47612519358506,
+          "bracket_prior": 4,
+          "commander": "Halana",
+          "cpr_z": 0.87104871495746,
+          "games": 16,
+          "wins": 6
+        },
+        {
           "b_post": 4.5752711946956,
           "b_post_map": 5.0,
           "b_post_sd": 0.42696194851427,
@@ -6313,6 +6317,16 @@
           "cpr_z": -0.83165158174164,
           "games": 3,
           "wins": 0
+        },
+        {
+          "b_post": 4.1201193630833,
+          "b_post_map": 4.25,
+          "b_post_sd": 0.60925084500554,
+          "bracket_prior": 4,
+          "commander": "Kenrith",
+          "cpr_z": 0.78572402707899,
+          "games": 4,
+          "wins": 2
         },
         {
           "b_post": 3.581152950873,
@@ -6363,16 +6377,6 @@
           "cpr_z": -0.708511290713,
           "games": 6,
           "wins": 1
-        },
-        {
-          "b_post": 4.1802883077473,
-          "b_post_map": 4.25,
-          "b_post_sd": 0.53298323740269,
-          "bracket_prior": 4,
-          "commander": "Kruphix",
-          "cpr_z": 0.69420265050486,
-          "games": 11,
-          "wins": 4
         },
         {
           "b_post": 4.0109497227886,
@@ -6455,6 +6459,16 @@
           "wins": 2
         },
         {
+          "b_post": 2.8469921560127,
+          "b_post_map": 2.75,
+          "b_post_sd": 0.81048849288613,
+          "bracket_prior": 3,
+          "commander": "Uugguu, the Omniplasm",
+          "cpr_z": -0.54731402571542,
+          "games": 2,
+          "wins": 0
+        },
+        {
           "b_post": 2.8873060650878,
           "b_post_map": 3.0,
           "b_post_sd": 0.82200687681301,
@@ -6465,6 +6479,16 @@
           "wins": 0
         },
         {
+          "b_post": 4.1109947581012,
+          "b_post_map": 4.25,
+          "b_post_sd": 0.5411634850129,
+          "bracket_prior": 4,
+          "commander": "Kruphix",
+          "cpr_z": 0.47368534147009,
+          "games": 12,
+          "wins": 4
+        },
+        {
           "b_post": 3.1521928046891,
           "b_post_map": 3.25,
           "b_post_sd": 0.68242097995686,
@@ -6473,16 +6497,6 @@
           "cpr_z": 0.46881197232462,
           "games": 10,
           "wins": 2
-        },
-        {
-          "b_post": 3.9743465912461,
-          "b_post_map": 4.25,
-          "b_post_sd": 0.67633261494566,
-          "bracket_prior": 4,
-          "commander": "Kenrith",
-          "cpr_z": 0.46116469158171,
-          "games": 2,
-          "wins": 1
         },
         {
           "b_post": 2.9065598833839,
@@ -6565,6 +6579,16 @@
           "wins": 0
         },
         {
+          "b_post": 3.7802308255976,
+          "b_post_map": 4.0,
+          "b_post_sd": 0.69043841194231,
+          "bracket_prior": 4,
+          "commander": "Tam, the Possibility",
+          "cpr_z": -0.29031162492129,
+          "games": 4,
+          "wins": 1
+        },
+        {
           "b_post": 4.0268599762798,
           "b_post_map": 4.25,
           "b_post_sd": 0.58639232347869,
@@ -6636,8 +6660,8 @@
         }
       ],
       "counts": {
-        "entries": 292,
-        "games": 73
+        "entries": 300,
+        "games": 75
       },
       "filters": {
         "brackets": [
@@ -6695,6 +6719,7 @@
           "Tam, the Possibility",
           "The Scarab God",
           "The Sentry",
+          "Uugguu, the Omniplasm",
           "Vivi",
           "Vnwxt",
           "Volo",
@@ -6717,6 +6742,64 @@
         ]
       },
       "games": [
+        {
+          "entries": [
+            {
+              "bracket": 4,
+              "commander": "Kenrith",
+              "player": "Fra"
+            },
+            {
+              "bracket": 4,
+              "commander": "Tam, the Possibility",
+              "player": "Da"
+            },
+            {
+              "bracket": 3,
+              "commander": "Uugguu, the Omniplasm",
+              "player": "Matti"
+            },
+            {
+              "bracket": 4,
+              "commander": "Kruphix",
+              "player": "Giamma"
+            }
+          ],
+          "id": 217,
+          "notes": "",
+          "played_at": "2026-12-03T00:01:00+01:00",
+          "pod_size": 4,
+          "winner_player": "Fra"
+        },
+        {
+          "entries": [
+            {
+              "bracket": 4,
+              "commander": "Kenrith",
+              "player": "Fra"
+            },
+            {
+              "bracket": 4,
+              "commander": "Tam, the Possibility",
+              "player": "Da"
+            },
+            {
+              "bracket": 3,
+              "commander": "Uugguu, the Omniplasm",
+              "player": "Matti"
+            },
+            {
+              "bracket": 4,
+              "commander": "Halana",
+              "player": "Giamma"
+            }
+          ],
+          "id": 216,
+          "notes": "",
+          "played_at": "2026-12-03T00:00:00+01:00",
+          "pod_size": 4,
+          "winner_player": "Da"
+        },
         {
           "entries": [
             {
@@ -8835,7 +8918,7 @@
           "winner_player": "Fra"
         }
       ],
-      "generated_utc": "1970-01-01T00:00:00Z",
+      "generated_utc": "2026-12-03T00:01:00+01:00Z",
       "meta_profile": {
         "method": "delta_player_minus_avg_table_excl_player",
         "min_games_default": 3,
@@ -8848,23 +8931,23 @@
       },
       "meta_profile_by_player": [
         {
-          "games_total": 61,
-          "games_used": 61,
+          "games_total": 63,
+          "games_used": 63,
           "mdi": 0.33333333333333,
-          "mpi": 0.49726775956284,
-          "oewr": -0.052521976087474,
-          "oewr_used": 61,
-          "oewr_z": -0.91367798922561,
+          "mpi": 0.49206349206349,
+          "oewr": -0.044185134343665,
+          "oewr_used": 63,
+          "oewr_z": -0.78088463252352,
           "player": "Fra"
         },
         {
-          "games_total": 60,
-          "games_used": 57,
-          "mdi": 0.2280701754386,
-          "mpi": 0.39181286549708,
-          "oewr": -0.086220206957559,
-          "oewr_used": 57,
-          "oewr_z": -1.4691045241821,
+          "games_total": 62,
+          "games_used": 59,
+          "mdi": 0.2316384180791,
+          "mpi": 0.38983050847458,
+          "oewr": -0.076175842693149,
+          "oewr_used": 59,
+          "oewr_z": -1.3194483089402,
           "player": "Da"
         },
         {
@@ -8878,23 +8961,23 @@
           "player": "Teo"
         },
         {
-          "games_total": 47,
-          "games_used": 42,
-          "mdi": -0.071428571428571,
-          "mpi": 0.37301587301587,
-          "oewr": 0.051959739215414,
-          "oewr_used": 42,
-          "oewr_z": 0.80567211710838,
+          "games_total": 49,
+          "games_used": 44,
+          "mdi": -0.11363636363636,
+          "mpi": 0.40151515151515,
+          "oewr": 0.043676768499823,
+          "oewr_used": 44,
+          "oewr_z": 0.69877989409361,
           "player": "Matti"
         },
         {
-          "games_total": 38,
-          "games_used": 38,
-          "mdi": -0.096491228070175,
-          "mpi": 0.39473684210526,
-          "oewr": 0.079583310617614,
-          "oewr_used": 38,
-          "oewr_z": 1.1718584500534,
+          "games_total": 40,
+          "games_used": 40,
+          "mdi": -0.075,
+          "mpi": 0.39166666666667,
+          "oewr": 0.06110857202886,
+          "oewr_used": 40,
+          "oewr_z": 0.9191908866736,
           "player": "Giamma"
         },
         {
@@ -8976,13 +9059,13 @@
         },
         {
           "commander": "Tam, the Possibility",
-          "games_total": 2,
-          "games_used": 2,
-          "mdi": 0.66666666666667,
-          "mpi": 0.66666666666667,
-          "oewr": -0.34498724056381,
-          "oewr_used": 2,
-          "oewr_z": -1.0263408958907,
+          "games_total": 4,
+          "games_used": 4,
+          "mdi": 0.5,
+          "mpi": 0.5,
+          "oewr": -0.067449350860637,
+          "oewr_used": 4,
+          "oewr_z": -0.29031162492129,
           "player": "Da"
         },
         {
@@ -9052,6 +9135,17 @@
           "player": "Fra"
         },
         {
+          "commander": "Kenrith",
+          "games_total": 4,
+          "games_used": 4,
+          "mdi": 0.5,
+          "mpi": 0.5,
+          "oewr": 0.18255064913936,
+          "oewr_used": 4,
+          "oewr_z": 0.78572402707899,
+          "player": "Fra"
+        },
+        {
           "commander": "Magda",
           "games_total": 3,
           "games_used": 3,
@@ -9060,17 +9154,6 @@
           "oewr": 0.24028479878882,
           "oewr_used": 3,
           "oewr_z": 0.84436040316431,
-          "player": "Fra"
-        },
-        {
-          "commander": "Kenrith",
-          "games_total": 2,
-          "games_used": 2,
-          "mdi": 0.66666666666667,
-          "mpi": 0.66666666666667,
-          "oewr": 0.15501275943619,
-          "oewr_used": 2,
-          "oewr_z": 0.46116469158171,
           "player": "Fra"
         },
         {
@@ -9174,24 +9257,24 @@
         },
         {
           "commander": "Halana",
-          "games_total": 15,
-          "games_used": 15,
-          "mdi": 0.22222222222222,
-          "mpi": 0.31111111111111,
-          "oewr": 0.12285560101321,
-          "oewr_used": 15,
-          "oewr_z": 1.068856200475,
+          "games_total": 16,
+          "games_used": 16,
+          "mdi": 0.22916666666667,
+          "mpi": 0.3125,
+          "oewr": 0.097057659627547,
+          "oewr_used": 16,
+          "oewr_z": 0.87104871495746,
           "player": "Giamma"
         },
         {
           "commander": "Kruphix",
-          "games_total": 11,
-          "games_used": 11,
-          "mdi": 0.15151515151515,
-          "mpi": 0.15151515151515,
-          "oewr": 0.092291482469476,
-          "oewr_used": 11,
-          "oewr_z": 0.69420265050486,
+          "games_total": 12,
+          "games_used": 12,
+          "mdi": 0.16666666666667,
+          "mpi": 0.16666666666667,
+          "oewr": 0.060441237167231,
+          "oewr_used": 12,
+          "oewr_z": 0.47368534147009,
           "player": "Giamma"
         },
         {
@@ -9313,6 +9396,17 @@
           "oewr": -0.18676340134642,
           "oewr_used": 3,
           "oewr_z": -0.83165158174164,
+          "player": "Matti"
+        },
+        {
+          "commander": "Uugguu, the Omniplasm",
+          "games_total": 2,
+          "games_used": 2,
+          "mdi": -1.0,
+          "mpi": 1.0,
+          "oewr": -0.1302656165276,
+          "oewr_used": 2,
+          "oewr_z": -0.54731402571542,
           "player": "Matti"
         },
         {
@@ -11247,7 +11341,7 @@
           "winner_player": "Matti"
         }
       ],
-      "generated_utc": "1970-01-01T00:00:00Z",
+      "generated_utc": "2026-12-03T00:01:00+01:00Z",
       "meta_profile": {
         "method": "delta_player_minus_avg_table_excl_player",
         "min_games_default": 3,
@@ -11853,14 +11947,14 @@
     "multiplayer": {
       "by_player": [
         {
-          "games": 145,
+          "games": 147,
           "player": "Da",
-          "wins": 36
+          "wins": 37
         },
         {
-          "games": 131,
+          "games": 133,
           "player": "Fra",
-          "wins": 44
+          "wins": 45
         },
         {
           "games": 112,
@@ -11868,12 +11962,12 @@
           "wins": 19
         },
         {
-          "games": 101,
+          "games": 103,
           "player": "Matti",
           "wins": 30
         },
         {
-          "games": 79,
+          "games": 81,
           "player": "Giamma",
           "wins": 24
         },
@@ -11909,7 +12003,7 @@
         {
           "bracket": 4,
           "commander": "Halana",
-          "games": 39,
+          "games": 40,
           "player": "Giamma",
           "wins": 13
         },
@@ -11972,7 +12066,7 @@
         {
           "bracket": 4,
           "commander": "Kruphix",
-          "games": 21,
+          "games": 22,
           "player": "Giamma",
           "wins": 8
         },
@@ -12117,6 +12211,20 @@
           "wins": 1
         },
         {
+          "bracket": 4,
+          "commander": "Kenrith",
+          "games": 6,
+          "player": "Fra",
+          "wins": 4
+        },
+        {
+          "bracket": 4,
+          "commander": "Tam, the Possibility",
+          "games": 6,
+          "player": "Da",
+          "wins": 1
+        },
+        {
           "bracket": 5,
           "commander": "Braids",
           "games": 5,
@@ -12152,13 +12260,6 @@
           "wins": 0
         },
         {
-          "bracket": 4,
-          "commander": "Kenrith",
-          "games": 4,
-          "player": "Fra",
-          "wins": 3
-        },
-        {
           "bracket": 5,
           "commander": "Zaxara l'esemplare",
           "games": 4,
@@ -12192,13 +12293,6 @@
           "games": 4,
           "player": "Stanka",
           "wins": 1
-        },
-        {
-          "bracket": 4,
-          "commander": "Tam, the Possibility",
-          "games": 4,
-          "player": "Da",
-          "wins": 0
         },
         {
           "bracket": 3,
@@ -12296,6 +12390,13 @@
           "commander": "Phelddagrif",
           "games": 2,
           "player": "Fra",
+          "wins": 0
+        },
+        {
+          "bracket": 3,
+          "commander": "Uugguu, the Omniplasm",
+          "games": 2,
+          "player": "Matti",
           "wins": 0
         },
         {
@@ -12481,14 +12582,14 @@
           "wins": 4
         },
         {
-          "b_post": 4.3966682097599,
+          "b_post": 4.4608660359084,
           "b_post_map": 4.75,
-          "b_post_sd": 0.51012844050495,
+          "b_post_sd": 0.46783426365733,
           "bracket_prior": 4,
           "commander": "Kenrith",
-          "cpr_z": 2.0233859355398,
-          "games": 4,
-          "wins": 3
+          "cpr_z": 2.0289545161803,
+          "games": 6,
+          "wins": 4
         },
         {
           "b_post": 3.3944502505187,
@@ -12581,16 +12682,6 @@
           "wins": 5
         },
         {
-          "b_post": 3.3968427089826,
-          "b_post_map": 3.5,
-          "b_post_sd": 0.74836653838142,
-          "bracket_prior": 4,
-          "commander": "Tam, the Possibility",
-          "cpr_z": -1.2958638983448,
-          "games": 4,
-          "wins": 0
-        },
-        {
           "b_post": 3.426126460052,
           "b_post_map": 3.5,
           "b_post_sd": 0.64579275508205,
@@ -12679,16 +12770,6 @@
           "cpr_z": 0.95180069378956,
           "games": 10,
           "wins": 5
-        },
-        {
-          "b_post": 4.3014689024736,
-          "b_post_map": 4.5,
-          "b_post_sd": 0.44028893975113,
-          "bracket_prior": 4,
-          "commander": "Kruphix",
-          "cpr_z": 0.9410224050366,
-          "games": 21,
-          "wins": 8
         },
         {
           "b_post": 2.6379177072158,
@@ -12781,6 +12862,16 @@
           "wins": 0
         },
         {
+          "b_post": 4.250278567147,
+          "b_post_map": 4.25,
+          "b_post_sd": 0.44578944874204,
+          "bracket_prior": 4,
+          "commander": "Kruphix",
+          "cpr_z": 0.78137526563927,
+          "games": 22,
+          "wins": 8
+        },
+        {
           "b_post": 3.2887229407472,
           "b_post_map": 3.25,
           "b_post_sd": 0.58386900577146,
@@ -12858,6 +12949,16 @@
           "commander": "Ognis",
           "cpr_z": 0.7160958447408,
           "games": 5,
+          "wins": 1
+        },
+        {
+          "b_post": 3.6286561425305,
+          "b_post_map": 3.75,
+          "b_post_sd": 0.68858399992193,
+          "bracket_prior": 4,
+          "commander": "Tam, the Possibility",
+          "cpr_z": -0.67757992115962,
+          "games": 6,
           "wins": 1
         },
         {
@@ -12951,6 +13052,16 @@
           "wins": 2
         },
         {
+          "b_post": 2.8469921560127,
+          "b_post_map": 2.75,
+          "b_post_sd": 0.81048849288613,
+          "bracket_prior": 3,
+          "commander": "Uugguu, the Omniplasm",
+          "cpr_z": -0.54731402571542,
+          "games": 2,
+          "wins": 0
+        },
+        {
           "b_post": 3.7314648275771,
           "b_post_map": 3.75,
           "b_post_sd": 0.75661571338926,
@@ -13021,16 +13132,6 @@
           "wins": 0
         },
         {
-          "b_post": 4.1421427559725,
-          "b_post_map": 4.25,
-          "b_post_sd": 0.39123191493604,
-          "bracket_prior": 4,
-          "commander": "Halana",
-          "cpr_z": 0.46475829440968,
-          "games": 39,
-          "wins": 13
-        },
-        {
           "b_post": 2.9065598833839,
           "b_post_map": 3.0,
           "b_post_sd": 0.82537801193109,
@@ -13079,6 +13180,16 @@
           "cpr_z": -0.3589902459697,
           "games": 10,
           "wins": 3
+        },
+        {
+          "b_post": 4.1043636560182,
+          "b_post_map": 4.0,
+          "b_post_sd": 0.39061569224559,
+          "bracket_prior": 4,
+          "commander": "Halana",
+          "cpr_z": 0.35559496309568,
+          "games": 40,
+          "wins": 13
         },
         {
           "b_post": 2.12376374429,
@@ -13202,8 +13313,8 @@
         }
       ],
       "counts": {
-        "entries": 682,
-        "games": 187
+        "entries": 690,
+        "games": 189
       },
       "filters": {
         "brackets": [
@@ -13279,6 +13390,7 @@
           "The Scarab God",
           "The Sentry",
           "Ulalek",
+          "Uugguu, the Omniplasm",
           "Vivi",
           "Vnwxt",
           "Volo",
@@ -13308,6 +13420,64 @@
         ]
       },
       "games": [
+        {
+          "entries": [
+            {
+              "bracket": 4,
+              "commander": "Kenrith",
+              "player": "Fra"
+            },
+            {
+              "bracket": 4,
+              "commander": "Tam, the Possibility",
+              "player": "Da"
+            },
+            {
+              "bracket": 3,
+              "commander": "Uugguu, the Omniplasm",
+              "player": "Matti"
+            },
+            {
+              "bracket": 4,
+              "commander": "Kruphix",
+              "player": "Giamma"
+            }
+          ],
+          "id": 217,
+          "notes": "",
+          "played_at": "2026-12-03T00:01:00+01:00",
+          "pod_size": 4,
+          "winner_player": "Fra"
+        },
+        {
+          "entries": [
+            {
+              "bracket": 4,
+              "commander": "Kenrith",
+              "player": "Fra"
+            },
+            {
+              "bracket": 4,
+              "commander": "Tam, the Possibility",
+              "player": "Da"
+            },
+            {
+              "bracket": 3,
+              "commander": "Uugguu, the Omniplasm",
+              "player": "Matti"
+            },
+            {
+              "bracket": 4,
+              "commander": "Halana",
+              "player": "Giamma"
+            }
+          ],
+          "id": 216,
+          "notes": "",
+          "played_at": "2026-12-03T00:00:00+01:00",
+          "pod_size": 4,
+          "winner_player": "Da"
+        },
         {
           "entries": [
             {
@@ -18402,7 +18572,7 @@
           "winner_player": "Fra"
         }
       ],
-      "generated_utc": "1970-01-01T00:00:00Z",
+      "generated_utc": "2026-12-03T00:01:00+01:00Z",
       "meta_profile": {
         "method": "delta_player_minus_avg_table_excl_player",
         "min_games_default": 3,
@@ -18415,23 +18585,23 @@
       },
       "meta_profile_by_player": [
         {
-          "games_total": 145,
-          "games_used": 142,
-          "mdi": 0.19542253521127,
-          "mpi": 0.39143192488263,
-          "oewr": -0.046777284703366,
-          "oewr_used": 142,
-          "oewr_z": -1.2400326865561,
+          "games_total": 147,
+          "games_used": 144,
+          "mdi": 0.19733796296296,
+          "mpi": 0.390625,
+          "oewr": -0.043209703820784,
+          "oewr_used": 144,
+          "oewr_z": -1.1533465421546,
           "player": "Da"
         },
         {
-          "games_total": 131,
-          "games_used": 131,
-          "mdi": 0.3059796437659,
-          "mpi": 0.50063613231552,
-          "oewr": 0.020869737185079,
-          "oewr_used": 131,
-          "oewr_z": 0.52866488663324,
+          "games_total": 133,
+          "games_used": 133,
+          "mdi": 0.30639097744361,
+          "mpi": 0.49812030075188,
+          "oewr": 0.023715132698724,
+          "oewr_used": 133,
+          "oewr_z": 0.6052736738531,
           "player": "Fra"
         },
         {
@@ -18445,23 +18615,23 @@
           "player": "Teo"
         },
         {
-          "games_total": 101,
-          "games_used": 96,
-          "mdi": -0.091145833333333,
-          "mpi": 0.38975694444444,
-          "oewr": 0.052395636158978,
-          "oewr_used": 96,
-          "oewr_z": 1.2068760215772,
+          "games_total": 103,
+          "games_used": 98,
+          "mdi": -0.10969387755102,
+          "mpi": 0.40221088435374,
+          "oewr": 0.048667855491905,
+          "oewr_used": 98,
+          "oewr_z": 1.1369732768661,
           "player": "Matti"
         },
         {
-          "games_total": 79,
-          "games_used": 79,
-          "mdi": 0.0010548523206751,
-          "mpi": 0.45886075949367,
-          "oewr": 0.043146243373571,
-          "oewr_used": 79,
-          "oewr_z": 0.90144203931555,
+          "games_total": 81,
+          "games_used": 81,
+          "mdi": 0.0092592592592593,
+          "mpi": 0.45576131687243,
+          "oewr": 0.034922596348113,
+          "oewr_used": 81,
+          "oewr_z": 0.73755511775568,
           "player": "Giamma"
         },
         {
@@ -18596,13 +18766,13 @@
         },
         {
           "commander": "Tam, the Possibility",
-          "games_total": 4,
-          "games_used": 4,
-          "mdi": 0.52083333333333,
-          "mpi": 0.52083333333333,
-          "oewr": -0.29280649917851,
-          "oewr_used": 4,
-          "oewr_z": -1.2958638983448,
+          "games_total": 6,
+          "games_used": 6,
+          "mdi": 0.45833333333333,
+          "mpi": 0.45833333333333,
+          "oewr": -0.12517481983816,
+          "oewr_used": 6,
+          "oewr_z": -0.67757992115962,
           "player": "Da"
         },
         {
@@ -18672,6 +18842,17 @@
           "player": "Fra"
         },
         {
+          "commander": "Kenrith",
+          "games_total": 6,
+          "games_used": 6,
+          "mdi": 0.45833333333333,
+          "mpi": 0.45833333333333,
+          "oewr": 0.37482518016184,
+          "oewr_used": 6,
+          "oewr_z": 2.0289545161803,
+          "player": "Fra"
+        },
+        {
           "commander": "Braids",
           "games_total": 5,
           "games_used": 5,
@@ -18702,17 +18883,6 @@
           "oewr": -0.34589122636669,
           "oewr_used": 5,
           "oewr_z": -1.675593989079,
-          "player": "Fra"
-        },
-        {
-          "commander": "Kenrith",
-          "games_total": 4,
-          "games_used": 4,
-          "mdi": 0.52083333333333,
-          "mpi": 0.52083333333333,
-          "oewr": 0.45719350082149,
-          "oewr_used": 4,
-          "oewr_z": 2.0233859355398,
           "player": "Fra"
         },
         {
@@ -18904,24 +19074,24 @@
         },
         {
           "commander": "Halana",
-          "games_total": 39,
-          "games_used": 39,
-          "mdi": 0.32905982905983,
-          "mpi": 0.4017094017094,
-          "oewr": 0.033078353943856,
-          "oewr_used": 39,
-          "oewr_z": 0.46475829440968,
+          "games_total": 40,
+          "games_used": 40,
+          "mdi": 0.32916666666667,
+          "mpi": 0.4,
+          "oewr": 0.025003608566323,
+          "oewr_used": 40,
+          "oewr_z": 0.35559496309568,
           "player": "Giamma"
         },
         {
           "commander": "Kruphix",
-          "games_total": 21,
-          "games_used": 21,
-          "mdi": 0.18650793650794,
-          "mpi": 0.18650793650794,
-          "oewr": 0.092213813118214,
-          "oewr_used": 21,
-          "oewr_z": 0.9410224050366,
+          "games_total": 22,
+          "games_used": 22,
+          "mdi": 0.19318181818182,
+          "mpi": 0.19318181818182,
+          "oewr": 0.074844482469319,
+          "oewr_used": 22,
+          "oewr_z": 0.78137526563927,
           "player": "Giamma"
         },
         {
@@ -19120,6 +19290,17 @@
           "oewr": -0.18676340134642,
           "oewr_used": 3,
           "oewr_z": -0.83165158174164,
+          "player": "Matti"
+        },
+        {
+          "commander": "Uugguu, the Omniplasm",
+          "games_total": 2,
+          "games_used": 2,
+          "mdi": -1.0,
+          "mpi": 1.0,
+          "oewr": -0.1302656165276,
+          "oewr_used": 2,
+          "oewr_z": -0.54731402571542,
           "player": "Matti"
         },
         {
@@ -19378,14 +19559,14 @@
       "wins": 3
     },
     {
-      "b_post": 4.3966682097599,
+      "b_post": 4.4608660359084,
       "b_post_map": 4.75,
-      "b_post_sd": 0.51012844050495,
+      "b_post_sd": 0.46783426365733,
       "bracket_prior": 4,
       "commander": "Kenrith",
-      "cpr_z": 2.0233859355398,
-      "games": 4,
-      "wins": 3
+      "cpr_z": 2.0289545161803,
+      "games": 6,
+      "wins": 4
     },
     {
       "b_post": 3.3170278649496,
@@ -19476,16 +19657,6 @@
       "cpr_z": 1.3922647991245,
       "games": 17,
       "wins": 9
-    },
-    {
-      "b_post": 3.3968427089826,
-      "b_post_map": 3.5,
-      "b_post_sd": 0.74836653838142,
-      "bracket_prior": 4,
-      "commander": "Tam, the Possibility",
-      "cpr_z": -1.2958638983448,
-      "games": 4,
-      "wins": 0
     },
     {
       "b_post": 3.426126460052,
@@ -19588,16 +19759,6 @@
       "wins": 0
     },
     {
-      "b_post": 4.3014689024736,
-      "b_post_map": 4.5,
-      "b_post_sd": 0.44028893975113,
-      "bracket_prior": 4,
-      "commander": "Kruphix",
-      "cpr_z": 0.9410224050366,
-      "games": 21,
-      "wins": 8
-    },
-    {
       "b_post": 2.6379177072158,
       "b_post_map": 2.75,
       "b_post_sd": 0.76082938160919,
@@ -19698,6 +19859,16 @@
       "wins": 2
     },
     {
+      "b_post": 4.250278567147,
+      "b_post_map": 4.25,
+      "b_post_sd": 0.44578944874204,
+      "bracket_prior": 4,
+      "commander": "Kruphix",
+      "cpr_z": 0.78137526563927,
+      "games": 22,
+      "wins": 8
+    },
+    {
       "b_post": 3.6452512835924,
       "b_post_map": 3.75,
       "b_post_sd": 0.75753881209405,
@@ -19765,6 +19936,16 @@
       "commander": "Ognis",
       "cpr_z": 0.7160958447408,
       "games": 5,
+      "wins": 1
+    },
+    {
+      "b_post": 3.6286561425305,
+      "b_post_map": 3.75,
+      "b_post_sd": 0.68858399992193,
+      "bracket_prior": 4,
+      "commander": "Tam, the Possibility",
+      "cpr_z": -0.67757992115962,
+      "games": 6,
       "wins": 1
     },
     {
@@ -19878,6 +20059,16 @@
       "wins": 4
     },
     {
+      "b_post": 2.8469921560127,
+      "b_post_map": 2.75,
+      "b_post_sd": 0.81048849288613,
+      "bracket_prior": 3,
+      "commander": "Uugguu, the Omniplasm",
+      "cpr_z": -0.54731402571542,
+      "games": 2,
+      "wins": 0
+    },
+    {
       "b_post": 3.7314648275771,
       "b_post_map": 3.75,
       "b_post_sd": 0.75661571338926,
@@ -19926,16 +20117,6 @@
       "cpr_z": -0.47398785011708,
       "games": 1,
       "wins": 0
-    },
-    {
-      "b_post": 4.1421427559725,
-      "b_post_map": 4.25,
-      "b_post_sd": 0.39123191493604,
-      "bracket_prior": 4,
-      "commander": "Halana",
-      "cpr_z": 0.46475829440968,
-      "games": 39,
-      "wins": 13
     },
     {
       "b_post": 2.9065598833839,
@@ -19996,6 +20177,16 @@
       "cpr_z": -0.3589902459697,
       "games": 10,
       "wins": 3
+    },
+    {
+      "b_post": 4.1043636560182,
+      "b_post_map": 4.0,
+      "b_post_sd": 0.39061569224559,
+      "bracket_prior": 4,
+      "commander": "Halana",
+      "cpr_z": 0.35559496309568,
+      "games": 40,
+      "wins": 13
     },
     {
       "b_post": 3.1078052040805,
@@ -20139,8 +20330,8 @@
     }
   ],
   "counts": {
-    "entries": 730,
-    "games": 211
+    "entries": 738,
+    "games": 213
   },
   "filters": {
     "brackets": [
@@ -20219,6 +20410,7 @@
       "The Scarab God",
       "The Sentry",
       "Ulalek",
+      "Uugguu, the Omniplasm",
       "Vivi",
       "Vnwxt",
       "Volo",
@@ -20249,6 +20441,64 @@
     ]
   },
   "games": [
+    {
+      "entries": [
+        {
+          "bracket": 4,
+          "commander": "Kenrith",
+          "player": "Fra"
+        },
+        {
+          "bracket": 4,
+          "commander": "Tam, the Possibility",
+          "player": "Da"
+        },
+        {
+          "bracket": 3,
+          "commander": "Uugguu, the Omniplasm",
+          "player": "Matti"
+        },
+        {
+          "bracket": 4,
+          "commander": "Kruphix",
+          "player": "Giamma"
+        }
+      ],
+      "id": 217,
+      "notes": "",
+      "played_at": "2026-12-03T00:01:00+01:00",
+      "pod_size": 4,
+      "winner_player": "Fra"
+    },
+    {
+      "entries": [
+        {
+          "bracket": 4,
+          "commander": "Kenrith",
+          "player": "Fra"
+        },
+        {
+          "bracket": 4,
+          "commander": "Tam, the Possibility",
+          "player": "Da"
+        },
+        {
+          "bracket": 3,
+          "commander": "Uugguu, the Omniplasm",
+          "player": "Matti"
+        },
+        {
+          "bracket": 4,
+          "commander": "Halana",
+          "player": "Giamma"
+        }
+      ],
+      "id": 216,
+      "notes": "",
+      "played_at": "2026-12-03T00:00:00+01:00",
+      "pod_size": 4,
+      "winner_player": "Da"
+    },
     {
       "entries": [
         {
@@ -25799,7 +26049,7 @@
       "winner_player": "Fra"
     }
   ],
-  "generated_utc": "1970-01-01T00:00:00Z",
+  "generated_utc": "2026-12-03T00:01:00+01:00Z",
   "meta_profile": {
     "method": "delta_player_minus_avg_table_excl_player",
     "min_games_default": 3,
@@ -25812,23 +26062,23 @@
   },
   "meta_profile_by_player": [
     {
-      "games_total": 157,
-      "games_used": 154,
-      "mdi": 0.22564935064935,
-      "mpi": 0.40638528138528,
-      "oewr": -0.038780492180332,
-      "oewr_used": 154,
-      "oewr_z": -1.0650946005107,
+      "games_total": 159,
+      "games_used": 156,
+      "mdi": 0.22702991452991,
+      "mpi": 0.40544871794872,
+      "oewr": -0.035589863577475,
+      "oewr_used": 156,
+      "oewr_z": -0.98373905230983,
       "player": "Da"
     },
     {
-      "games_total": 138,
-      "games_used": 138,
-      "mdi": 0.31219806763285,
-      "mpi": 0.4969806763285,
-      "oewr": 0.0048116820859598,
-      "oewr_used": 138,
-      "oewr_z": 0.12463242528292,
+      "games_total": 140,
+      "games_used": 140,
+      "mdi": 0.3125,
+      "mpi": 0.49464285714286,
+      "oewr": 0.0077442086110537,
+      "oewr_used": 140,
+      "oewr_z": 0.20203797927965,
       "player": "Fra"
     },
     {
@@ -25842,23 +26092,23 @@
       "player": "Teo"
     },
     {
-      "games_total": 102,
-      "games_used": 97,
-      "mdi": -0.09020618556701,
-      "mpi": 0.38573883161512,
-      "oewr": 0.046700835786205,
-      "oewr_used": 97,
-      "oewr_z": 1.0791696082449,
+      "games_total": 104,
+      "games_used": 99,
+      "mdi": -0.10858585858586,
+      "mpi": 0.39814814814815,
+      "oewr": 0.043125755941482,
+      "oewr_used": 99,
+      "oewr_z": 1.0106262496477,
       "player": "Matti"
     },
     {
-      "games_total": 87,
-      "games_used": 87,
-      "mdi": 0.00095785440613029,
-      "mpi": 0.41666666666667,
-      "oewr": 0.03917877271853,
-      "oewr_used": 87,
-      "oewr_z": 0.84432109089165,
+      "games_total": 89,
+      "games_used": 89,
+      "mdi": 0.0084269662921349,
+      "mpi": 0.41479400749064,
+      "oewr": 0.031783486564013,
+      "oewr_used": 89,
+      "oewr_z": 0.69200858487226,
       "player": "Giamma"
     },
     {
@@ -25993,13 +26243,13 @@
     },
     {
       "commander": "Tam, the Possibility",
-      "games_total": 4,
-      "games_used": 4,
-      "mdi": 0.52083333333333,
-      "mpi": 0.52083333333333,
-      "oewr": -0.29280649917851,
-      "oewr_used": 4,
-      "oewr_z": -1.2958638983448,
+      "games_total": 6,
+      "games_used": 6,
+      "mdi": 0.45833333333333,
+      "mpi": 0.45833333333333,
+      "oewr": -0.12517481983816,
+      "oewr_used": 6,
+      "oewr_z": -0.67757992115962,
       "player": "Da"
     },
     {
@@ -26080,6 +26330,17 @@
       "player": "Fra"
     },
     {
+      "commander": "Kenrith",
+      "games_total": 6,
+      "games_used": 6,
+      "mdi": 0.45833333333333,
+      "mpi": 0.45833333333333,
+      "oewr": 0.37482518016184,
+      "oewr_used": 6,
+      "oewr_z": 2.0289545161803,
+      "player": "Fra"
+    },
+    {
       "commander": "Braids",
       "games_total": 5,
       "games_used": 5,
@@ -26110,17 +26371,6 @@
       "oewr": -0.34589122636669,
       "oewr_used": 5,
       "oewr_z": -1.675593989079,
-      "player": "Fra"
-    },
-    {
-      "commander": "Kenrith",
-      "games_total": 4,
-      "games_used": 4,
-      "mdi": 0.52083333333333,
-      "mpi": 0.52083333333333,
-      "oewr": 0.45719350082149,
-      "oewr_used": 4,
-      "oewr_z": 2.0233859355398,
       "player": "Fra"
     },
     {
@@ -26323,24 +26573,24 @@
     },
     {
       "commander": "Halana",
-      "games_total": 39,
-      "games_used": 39,
-      "mdi": 0.32905982905983,
-      "mpi": 0.4017094017094,
-      "oewr": 0.033078353943856,
-      "oewr_used": 39,
-      "oewr_z": 0.46475829440968,
+      "games_total": 40,
+      "games_used": 40,
+      "mdi": 0.32916666666667,
+      "mpi": 0.4,
+      "oewr": 0.025003608566323,
+      "oewr_used": 40,
+      "oewr_z": 0.35559496309568,
       "player": "Giamma"
     },
     {
       "commander": "Kruphix",
-      "games_total": 21,
-      "games_used": 21,
-      "mdi": 0.18650793650794,
-      "mpi": 0.18650793650794,
-      "oewr": 0.092213813118214,
-      "oewr_used": 21,
-      "oewr_z": 0.9410224050366,
+      "games_total": 22,
+      "games_used": 22,
+      "mdi": 0.19318181818182,
+      "mpi": 0.19318181818182,
+      "oewr": 0.074844482469319,
+      "oewr_used": 22,
+      "oewr_z": 0.78137526563927,
       "player": "Giamma"
     },
     {
@@ -26550,6 +26800,17 @@
       "oewr": -0.18676340134642,
       "oewr_used": 3,
       "oewr_z": -0.83165158174164,
+      "player": "Matti"
+    },
+    {
+      "commander": "Uugguu, the Omniplasm",
+      "games_total": 2,
+      "games_used": 2,
+      "mdi": -1.0,
+      "mpi": 1.0,
+      "oewr": -0.1302656165276,
+      "oewr_used": 2,
+      "oewr_z": -0.54731402571542,
       "player": "Matti"
     },
     {
