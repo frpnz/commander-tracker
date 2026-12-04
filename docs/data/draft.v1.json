@@ -1,11 +1,124 @@
 {
   "schema": "draft.v1",
-  "generated_utc": "2026-11-06T20:20:00Z",
+  "generated_utc": "2026-11-27T20:00:00Z",
   "counts": {
-    "tournaments": 5,
-    "players": 8
+    "tournaments": 6,
+    "players": 9
   },
   "tournaments": [
+    {
+      "id": 11,
+      "played_at": "2026-11-27 20:00:00",
+      "name": "Mystery Booster Commander Edition",
+      "format": "Commander Draft",
+      "rounds": 3,
+      "notes": "Punteggio 9/5/3/0; classifica finale: Giamma 23, Teo 21, Fra 14, Andre 13, Ivan 12, Matti 8, Stanka 6, Da 5.",
+      "standings": [
+        {
+          "player": "Giamma",
+          "record": {
+            "w": 2,
+            "l": 1,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.6666666666666666,
+          "via_pct": null,
+          "rank": 1
+        },
+        {
+          "player": "Teo",
+          "record": {
+            "w": 2,
+            "l": 1,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.6666666666666666,
+          "via_pct": null,
+          "rank": 2
+        },
+        {
+          "player": "Fra",
+          "record": {
+            "w": 1,
+            "l": 2,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.3333333333333333,
+          "via_pct": null,
+          "rank": 3
+        },
+        {
+          "player": "Ivan",
+          "record": {
+            "w": 1,
+            "l": 2,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.3333333333333333,
+          "via_pct": null,
+          "rank": 4
+        },
+        {
+          "player": "Andre",
+          "record": {
+            "w": 0,
+            "l": 3,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.0,
+          "via_pct": null,
+          "rank": 5
+        },
+        {
+          "player": "Da",
+          "record": {
+            "w": 0,
+            "l": 3,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.0,
+          "via_pct": null,
+          "rank": 6
+        },
+        {
+          "player": "Matti",
+          "record": {
+            "w": 0,
+            "l": 3,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.0,
+          "via_pct": null,
+          "rank": 7
+        },
+        {
+          "player": "Stanka",
+          "record": {
+            "w": 0,
+            "l": 3,
+            "d": 0
+          },
+          "matches": 3,
+          "match_win_pct": 0.0,
+          "via_pct": null,
+          "rank": 8
+        }
+      ],
+      "playoffs": null,
+      "podium": {
+        "gold": "Giamma",
+        "silver": "Teo",
+        "bronze": "Fra",
+        "method": "standings"
+      }
+    },
     {
       "id": 10,
       "played_at": "2026-11-06 20:20:00",
@@ -455,67 +568,67 @@
   "by_player": [
     {
       "player": "Matti",
-      "tournaments": 3,
-      "matches": 16,
+      "tournaments": 4,
+      "matches": 19,
       "wins": 15,
-      "losses": 1,
+      "losses": 4,
       "draws": 0,
-      "match_win_pct": 0.9375,
+      "match_win_pct": 0.7894736842105263,
       "via_avg": 46.56666666666667,
       "via_n": 3,
       "best_rank": 1,
-      "avg_rank": 1.0,
+      "avg_rank": 2.5,
       "podium_gold": 3,
       "podium_silver": 0,
       "podium_bronze": 0,
       "podium_total": 3
     },
     {
-      "player": "Ivan",
-      "tournaments": 1,
-      "matches": 3,
-      "wins": 2,
-      "losses": 1,
+      "player": "Giamma",
+      "tournaments": 6,
+      "matches": 30,
+      "wins": 17,
+      "losses": 13,
       "draws": 0,
-      "match_win_pct": 0.6666666666666666,
+      "match_win_pct": 0.5666666666666667,
+      "via_avg": 49.462,
+      "via_n": 5,
+      "best_rank": 1,
+      "avg_rank": 2.1666666666666665,
+      "podium_gold": 2,
+      "podium_silver": 2,
+      "podium_bronze": 1,
+      "podium_total": 5
+    },
+    {
+      "player": "Ivan",
+      "tournaments": 2,
+      "matches": 6,
+      "wins": 3,
+      "losses": 3,
+      "draws": 0,
+      "match_win_pct": 0.5,
       "via_avg": 77.8,
       "via_n": 1,
       "best_rank": 2,
-      "avg_rank": 2.0,
+      "avg_rank": 3.0,
       "podium_gold": 0,
       "podium_silver": 1,
       "podium_bronze": 0,
       "podium_total": 1
     },
     {
-      "player": "Giamma",
-      "tournaments": 5,
-      "matches": 27,
-      "wins": 15,
-      "losses": 12,
-      "draws": 0,
-      "match_win_pct": 0.5555555555555556,
-      "via_avg": 49.462,
-      "via_n": 5,
-      "best_rank": 1,
-      "avg_rank": 2.4,
-      "podium_gold": 1,
-      "podium_silver": 2,
-      "podium_bronze": 1,
-      "podium_total": 4
-    },
-    {
       "player": "Da",
-      "tournaments": 5,
-      "matches": 25,
+      "tournaments": 6,
+      "matches": 28,
       "wins": 13,
-      "losses": 11,
+      "losses": 14,
       "draws": 1,
-      "match_win_pct": 0.54,
+      "match_win_pct": 0.48214285714285715,
       "via_avg": 59.096000000000004,
       "via_n": 5,
       "best_rank": 2,
-      "avg_rank": 4.0,
+      "avg_rank": 4.333333333333333,
       "podium_gold": 0,
       "podium_silver": 1,
       "podium_bronze": 2,
@@ -523,16 +636,16 @@
     },
     {
       "player": "Stanka",
-      "tournaments": 4,
-      "matches": 22,
+      "tournaments": 5,
+      "matches": 25,
       "wins": 10,
-      "losses": 10,
+      "losses": 13,
       "draws": 2,
-      "match_win_pct": 0.5,
+      "match_win_pct": 0.44,
       "via_avg": 52.01,
       "via_n": 4,
       "best_rank": 1,
-      "avg_rank": 4.0,
+      "avg_rank": 4.8,
       "podium_gold": 1,
       "podium_silver": 0,
       "podium_bronze": 0,
@@ -540,20 +653,20 @@
     },
     {
       "player": "Teo",
-      "tournaments": 4,
-      "matches": 21,
-      "wins": 8,
-      "losses": 13,
+      "tournaments": 5,
+      "matches": 24,
+      "wins": 10,
+      "losses": 14,
       "draws": 0,
-      "match_win_pct": 0.38095238095238093,
+      "match_win_pct": 0.4166666666666667,
       "via_avg": 54.025,
       "via_n": 4,
-      "best_rank": 3,
-      "avg_rank": 4.25,
+      "best_rank": 2,
+      "avg_rank": 3.8,
       "podium_gold": 0,
-      "podium_silver": 0,
+      "podium_silver": 1,
       "podium_bronze": 2,
-      "podium_total": 2
+      "podium_total": 3
     },
     {
       "player": "Lori",
@@ -574,20 +687,37 @@
     },
     {
       "player": "Fra",
-      "tournaments": 5,
-      "matches": 26,
-      "wins": 7,
-      "losses": 19,
+      "tournaments": 6,
+      "matches": 29,
+      "wins": 8,
+      "losses": 21,
       "draws": 0,
-      "match_win_pct": 0.2692307692307692,
+      "match_win_pct": 0.27586206896551724,
       "via_avg": 55.894000000000005,
       "via_n": 5,
       "best_rank": 2,
-      "avg_rank": 5.0,
+      "avg_rank": 4.666666666666667,
       "podium_gold": 0,
       "podium_silver": 1,
+      "podium_bronze": 1,
+      "podium_total": 2
+    },
+    {
+      "player": "Andre",
+      "tournaments": 1,
+      "matches": 3,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "match_win_pct": 0.0,
+      "via_avg": null,
+      "via_n": 0,
+      "best_rank": 5,
+      "avg_rank": 5.0,
+      "podium_gold": 0,
+      "podium_silver": 0,
       "podium_bronze": 0,
-      "podium_total": 1
+      "podium_total": 0
     }
   ]
 }
